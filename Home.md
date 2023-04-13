@@ -1,6 +1,6 @@
-**# Welcome to The Evolution Of Linux.**
+# Welcome to The Evolution Of Linux.
 
-## Contents: History, evolution and flavors of Linux.
+This page will discuss the history fo linux from the earlly stages to the current flavors.
 
 
 
