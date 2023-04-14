@@ -1,1 +1,9 @@
-# Test
+Numerous quantitative studies have been conducted on free/open-source software, with a particular focus on topics such as market share and reliability. Linux has been the subject of numerous studies, with analysts and proponents attributing its relative success to its security, reliability, low cost, and freedom from vendor lock-in. The Linux operating system market is expected to grow by 19.2% by 2027, reaching $15.64 billion, compared to $3.89 billion in 2019.
+
+In terms of market share on desktop computers, Linux has an estimated market share of around 2.5%, compared to Microsoft Windows with a market share of around 75.5%, and macOS with a market share of around 14.9%. However, Linux is the dominant operating system for web servers, with an estimated 96.55% of web servers running on Linux, compared to 1.73% running on Windows, and 1.72% running on FreeBSD.
+
+Android, which is based on the Linux kernel, has become the dominant operating system for smartphones, with 71.9% of smartphones accessing the internet worldwide using Android as of July 2022. Android is also a popular operating system for tablets, responsible for more than 60% of tablet sales as of 2013.
+
+Linux has also been the platform of choice in the film industry, with major studios such as DreamWorks Animation, Pixar, Weta Digital, and Industrial Light & Magic migrating to Linux. More than 95% of the servers and desktops at large animation and visual effects companies use Linux.
+
+Linux distributions have gained popularity with various local and national governments, with some countries such as China and India mandating the use of Linux on computers in certain institutions. Regions in Spain have also developed their own Linux distributions, which are widely used in education and official institutions. North Korea's Red Star OS, developed since 2002, is based on a version of Fedora Linux.
