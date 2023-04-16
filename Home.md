@@ -4,7 +4,7 @@ Linux is the most popular operating system in the world. MIscrosoft's Windows ma
 
 
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uclSTg1rYvSuJnuWeiftkNEfAvkh6MuQ1vvWkKfs&s
+[alttext](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uclSTg1rYvSuJnuWeiftkNEfAvkh6MuQ1vvWkKfs&s)
 
 
 
