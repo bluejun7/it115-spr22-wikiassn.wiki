@@ -11,7 +11,7 @@ Most Linux distributions are spans from a few main distributions. Below is a lis
 Other notable OS that are ran on Linux:
 
 * Android is a flavor of Linux
-* Chrome OS is also a distribution Linux
+* Chrome OS is also a distribution of Linux
 * Cisco Management in switches and routers have their own proprietary Linux system that is based off of Linux
 
 References: https://en.wikipedia.org/wiki/Linux_distribution#:~:text=Debian%2C%20a%20non%2Dcommercial%20distribution,by%20British%20company%20Canonical%20Ltd.
