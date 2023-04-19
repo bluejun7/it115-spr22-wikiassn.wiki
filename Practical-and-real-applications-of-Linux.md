@@ -6,4 +6,4 @@ Android, which is based on the Linux kernel, has become the dominant operating s
 
 Linux has also been the platform of choice in the film industry, with major studios such as DreamWorks Animation, Pixar, Weta Digital, and Industrial Light & Magic migrating to Linux. More than 95% of the servers and desktops at large animation and visual effects companies use Linux.
 
-Linux distributions have gained popularity with various local and national governments, with some countries such as China and India mandating the use of Linux on computers in certain institutions. Regions in Spain have also developed their own Linux distributions, which are widely used in education and official institutions. North Korea's Red Star OS, developed since 2002, is based on a version of Fedora Linux.
+Linux distributions have gained popularity with various local and national governments, with some countries such as China and India mandating the use of Linux on computers in certain institutions. Regions in Spain have also developed their own Linux distributions, which are widely used in education and official institutions. 
